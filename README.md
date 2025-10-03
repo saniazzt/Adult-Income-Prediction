@@ -38,3 +38,6 @@ Python, Pandas, NumPy, Scikit-learn, XGBoost, LightGBM, Matplotlib, Seaborn
 ## Conclusion
 
 A complete pipeline for predicting income class with machine learning, demonstrating preprocessing, feature engineering, modeling, and evaluation.
+
+![model scoring](image.png)
+*The result of model comparison based on 4 performance metrics* 
